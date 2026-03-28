@@ -1,0 +1,69 @@
+Bandit Game DAta--
+
+level 0: bandit0   ---> simple login:
+ssh bandit0@bandit.labs.overthewire.org -p 2220
+and use the password 'bandit0'- as shown in the level0 instructions
+
+level 1: ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If
+after loging-in into ssh bandit0@bandit.labs.overthewire.org -p 2220
+use cat [file name] to see the password, cat shows the content of the file on the terminal itself
+
+level 2: 263JGJPfgU6LtdEvgfWU1XP5yac29mFx
+after loging-in into ssh bandit1@bandit.labs.overthewire.org -p 2220
+you will see a '-' file. this is a valid file in linux, but creates problems with rm, cat, mv...
+so, to see the password of this, use: "cat ./-" or "cat --"
+
+level 3: MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx
+after logging into ssh bandit2@bandit.labs.overthewire.org -p 2220 
+you will see a file named, --spaces in this filename--
+and to read this file you cant do cat --space in this filename ---> cause the spaces between cause trouble
+so, we use ---> cat -- "--spaces in this filename--"
+yeah i tried using, ---> cat ./--spaces\ in\ this\ filename ---> but this didnt worked out for me
+
+
+level 4: 2WmrDFRmJIq3IPxneAaMGhap0pFhF3NJ
+after ligging-in into ssh bandit3@bandit.labs.overthewire.org -p 2220 
+you will see a directory "inhere", you do into that directory using "cd inhere"
+and there you use 'ls' but see no file!!!
+then use 'ls -a' revealing hidden files, 
+use 'cat ...Hidden-FROM-You'---> cat is a keyword to perform anaction of showing the text or info stored in the file on th terminal itself
+
+
+level 5: 4oQYVPkxZOOEOO5pTW81FB8j8lxXGUQw
+log in: ssh bandit4@bandit.labs.overthewire.org -p 2220
+see a file named 'inhere'---> open it, seeing many files...
+i thought making a smart guess might work--> so i tried [grep -R "2"]---> thinking if the file contained a password then 2 might be there.. but 2 files had it 04 and 01. but password wasnt there, and then i checked all the files one by one... 
+BUT THIS COOL THING MIGHT WORK OUT WITH A MORE CLEVER OR CALCULATED ESTIMATION
+
+level 6: HWasnPhtq9AVKe0dmk45nxy20cvUa6EG
+in bandit5----------
+run "find . -type f -size 1033c ! -executable", to find the file with 1033 bytes and is exicutable....
+this will filter out the file for you and then there are two files, '-file2' and '.file2'...
+.file2 is hidden and use ls -a to see it 
+open it and there is your password :)
+
+level 7: morbNTDkSW6jIlUc0ymOdMaLnOlFVAaj
+to set the filter... "find / -type f -user bandit7 -group bandit6 -size 33c"
+showing the files which meet the criteria.
+So does it shows all the files, or hides some files and nned to use some thing like 'ls -a'?
+
+
+level 8: dfwvzFQi4mU0wfNbFOe9RoWskMLg7eEc
+data.txt --> huge key and value combination type thing storign password against names.
+to find our desired thing---> [strings data.txt | grep "millionth"]
+giving us hte key value pair of 'milionth'
+
+level 9:  4CKMh1JI91bUIZZPXDqGanal4xvAg0JM
+use man [comand/operation name]
+
+[sort data.txt] to arrange the repeating sequence in order
+
+[sort data.txt | uniq -c] this will count the occurance of the sequence 
+
+
+
+
+
+level 10: FGUW5ilLVJrxX9kMYMmlN4MgbpfMiqey
+
+
